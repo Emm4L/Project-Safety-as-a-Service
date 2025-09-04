@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuale Della Valutazione Rischi Aziendale</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!--Parte superiore della pagina con titolo e navigazione-->
+    <header>
+      <h1><span class="descrizione">Valutazione Rischi Aziendali</span></h1>
+      <p>Principi di gestione e valutazione del rischio per la sicurezza sul lavoro.</p>
+        
+        <!--Navigazione tra le differenti sezioni-->
+        <nav>
+            <a href="#introduzione">📈 Andamento della sicurezza sul lavoro in Italia</a>
+            <a href="#decreto">🏛️ D.Lgs. 81/08</a>
+            <a href="#figure_professionali">🏭 Figure Professionali</a>
+            <a href="#tipologie">🏭 Tipologie di Rischio</a>
+            <a href="#metodologie">🧮 Calcolo del fattore di Rischio</a>
+            <a href="#approcci_tecniche">📐 Approcci e Tecniche di valutazione del rischio</a>
+            <a href="#bibliografia_normativa">📚 Fonti</a>
+            <a href="#download">🔗 Download & Github</a>
+        </nav>
+    </header>
+    
+    <!--Main (Corpo principale della pagina)-->
+    <main>
+        <!--INTRODUZIONE: situazione attuale in Italia-->
+        <section id="introduzione">
+            <h2>📈 Andamento della sicurezza sul lavoro in Italia</h2>
+             <p>I dati INAIL dei primi cinque mesi del 2025 mostrano una  diminuzione generale degli infortuni <strong>(-2,2%)</strong>, rispetto allo stesso periodo del 2024.</strong><sup><a href="#ref1">[1]</a></sup></p>
+            
+            <div class="riquadro_statistiche">
+                <h3>📉 Statistiche Infortuni sul Lavoro</h3>
+                <div class="numero_grande">-14,5%</div>
+                <p>L'incidenza infortunistica è passata così da 800 denunce, del maggio 2019, alle 684 nel 2025. <sup><a href="#ref1">[1]</a></sup></p>.</p>
+            </div>   
+        </section>
+
+
+        <!--DECRETO: il pilastro normativo-->
+        <section id="decreto">
+            <h2>🏛️ D.Lgs. 81/08</h2>
+            <p>Il D.Lgs 81/08 rappresenta il pilastro su cui si fonda il sistema prevenzionistico italiano e si articola in 13 titoli, 306 articoli e 51 allegati.</p>
+
+            <h3>📜 Principali Normative</h3>
+            <!--Articoli fondamentali del decreto-->
+            <div class="griglia_articoli">
+                    <h4>📖 Definizioni (Art.2) <sup><a href="#ref2">[2]</a></sup></h4>
+                    <p>Nell'Art.2 ritroviamo le definizioni di <cite>pericolo</cite> come "proprietà intrinseca di causare danni", di <cite>rischio</cite> come "probabilità di raggiungimento del danno" e di <cite>prevenzione</cite> come "complesso delle misure per evitare i rischi".</p>
+            
+                    <h4>⚖️ Obblighi del datore di lavoro non delegabili (Art.17) <sup><a href="#ref3">[3]</a></sup></h4>
+                    <p>L'articolo contiene gli obblighi non delegabili per il datore di lavoro. Questi sono relativi alla  valutazione dei rischi,con la conseguente redazione del DVR (Art.28), e la nomina del Responsabile del Servizio di Prevenzione e Protezione (RSPP).</p>
+        
+                    <h4>⚖️ Obblighi del datore di lavoro e del dirigente (Art.18) <sup><a href="#ref4">[4]</a></sup></h4>
+                    <p>In questo articolo sono menzionati gli obblighi del datore di lavoro e del dirigente.</p>
+             
+                    <h4>🩺 Sorveglianza sanitaria (Art.41) <sup><a href="#ref5">[5]</a></sup></h4>
+                    <p>Questo articolo vuole regolamentare la sorveglianza sanitaria effettuata dal medico competente.</p>
+            </div>
+        </section>
+
+        <section id="figure_professionali">
+            <h2>👥 Figure Professionali</h2>
+            <p>Il D.Lgs. individua un sistema di prevenzione che coinvolge tutte le figure professionali, ritenute figure chiave, al fine di eliminare o ridurre i rischi e i pericoli sul luogo di lavoro attraverso la valutazione del rischio e la conseguente elaborazione del DVR.</p>
+            
+            <!--Figure principali della sicurezza-->
+            <div class="griglia_figure">
+                <h4>👔 Datore di Lavoro</h4> 
+                    <p>È il soggetto con maggiore responsabilità in azienda, sul quale ricadono gli obblighi degli Art. 17 <sup><a href="#ref3">[3]</a></sup> e 18 <sup><a href="#ref4">[4]</a></sup></p>
+
+                <h4>🛡️ Responsabile del Servizio Prevenzione e Protezione (RSPP)</h4>
+                    <p>Figura di consulenza esperta che individua i rischi, elabora procedure di sicurezza e propone programmi di formazione</p>
+     
+                <h4>🩺 Medico Competente</h4>
+                    <p>Figura specializzata che collabora alla valutazione effettuando sorveglianza sanitaria negli ambienti annualmente</p>
+           
+                <h4>👷 Rappresentante dei Lavoratori per la Sicurezza (RLS)</h4>
+                    <p>Figura eletta dai lavoratori per rendere possibile la collaborazione nella verifica delle misure di sicurezza</p>
+            </div>
+        </section>
+
+        <!--TIPOLOGIE: le categorie di rischio-->
+        <section id="tipologie">
+            <h2>🏭 Tipologie di Rischio</h2>
+            <p>É possibile classificare i rischi in tre macro-categorie:</p>
+            
+            <div class="griglia_rischi">
+                    <h4>🔧 Rischi di natura infortunistica</h4>
+                    <p>Rischi legati a fattori strutturali, meccanici, elettrici, sostanze pericolose, esplosioni e incendi.</p>
+
+                    <h4>🧪 Rischi di natura igienico-ambientale</h4>
+                    <p>Comprendono l'esposizione ad agenti chimici, fisici, biologici e a materiali cancerogeni e mutageni.</p>
+        
+                    <h4>🧠 Rischi trasversali</h4>
+                    <p>Legati all'organizzazione del lavoro, a fattori psicologici ed ergonomici e a condizioni di lavoro difficili.</p>
+            </div>
+        </section>
+
+        <!--METODOLOGIE: calcolo del rischio-->
+        <section id="metodologie">
+            <h2>🧮 Calcolo del fattore di rischio</h2>
+            <p>Da un punto di vista matematico semplificato il rischio si può esprimere come:</p>
+            
+            <div class="riquadro_formula">
+                <p><strong>R = f × M</strong></p>
+                <small>Dove "f" indica la frequenza/probabilità di accadimento dell’evento e "M" la magnitudo dei suoi effetti.</small>
+            </div>
+
+            <p>Per quantificare le due variabili, attraverso la matrice di rischio, spesso si utilizzano due scale che prevedono 4 valori ciascuna. Ogni incrocio delle diverse combinazioni, in formato matriciale, può darci un esempio di stima del rischio basato su 16 valori compresi negli intervalli riportati nella seguente gamma di soglie del rischio da valutare:</p>
+
+            <!--utilizzo il tag colori per evitare di aggiungere 4 classi differenti nel foglio del CSS-->
+            <li><span style="background-color: #f1faee">1 ≤ [R] ≤ 2 Rischio: basso</span></li>
+            <li><span style="background-color: #9fc7aa">3 ≤ [R] ≤ 4 Rischio: moderato</span></li>
+            <li><span style="background-color: #f2e88a">5 ≤ [R] ≤ 7 Rischio: medio</span></li>
+            <li><span style="background-color: #ffd483">8 ≤ [R] ≤ 10 Rischio: rilevante</span></li>
+            <li><span style="background-color: #ff7d7d">11 ≤ [R] ≤ 16 Rischio: alto</span></li>
+
+        </section>
+
+        <!--APPROCCI E TECNICHE DI VALUTAZIONE DEL RISCHIO-->
+        <section id="approcci_tecniche">
+            <h2>📐 Approcci e Tecniche di valutazione del rischio</h2>
+            <p>Esistono molteplici approcci con le tecniche da poter utilizzare a seconda della situazione .</p>
+            
+            <div class="griglia_tecniche">
+                    <h4>Diagramma di Ishikawa e Bow-tie Analysis</h4>
+                    <p>Entrambi utilizzati come approcci qualitativi con una modalità visiva che permette di visualizzare la relazione causa-evento-conseguenza.</p>
+
+                    <h4>Indici di rischio</h4>
+                    <p>Serve a valutare la significatività dei rischi, assegnando delle valutazioni ai fattori ritenuti influenzanti.</p>
+
+                    <h4>Simulazione Monte Carlo</h4>
+                    <p>Viene impiegata per analizzare le probabilità attraverso dei metodi che utilizzano campionamenti casuali </p>
+
+                    <h4>VAR</h4>
+                    <p>É l'indicatore di rischio che calcola la perdita massima di un investimento in un certo lasso di tempo. Esistono diverse tecniche per calcolarlo.</p>
+
+                    <h4>ETA</h4>
+                    <p>Permette di rappresentare l'influenza di successo o fallimento di alcuni controlli e di quantificarla attraverso calcoli probabilistici</p>
+
+                    <h4>FTA</h4>
+                    <p>Viene utilizzata per l'analisi delle cause indesiderate di un evento facendo uso della logica booleana per descrivere le combinazioni di errori.</p>
+
+                    <h4>FMEA</h4>
+                    <p>Viene calcolato attraverso la formula RPN = P x G x R utilizzando i fattori di probabilità, gravità e rilevamento.La scala comporta numeri di priorità al rischio compresi tra 1 e 1.000.</p>    
+
+                    <h4>Metodo FINE</h4>
+                    <p>Viene aggiunta la variabile del fattore di costo (R = C x E x P), rappresentando il rapporto tra costo e beneficio</p>
+                    <h4>Metodo KINNEY</h4>
+                    <p>Viene eliminato il fattore di costo presente nel metodo FINE e viene utilizzata una scala  con un range di valori da 0,1 a 100</p>
+            </div>
+        </section>
+
+
+        <!--BIBLIOGRAFIA: riferimenti e fonti-->
+        <section id="bibliografia_normativa">
+            <h2>📚 Fonti</h2>
+            <ol class="lista_bibliografia">
+
+                <li id="ref1"><a href="https://www.inail.it/portale/it/inail-comunica/comunicati-stampa/comunicato-stampa.2025.07.denunce-di-infortuni-e-malattie-professionali-i-dati-inail-di-maggio.html">INAIL, Denunce di infortuni e malattie professionali, i dati Inail di maggio</a></li>
+
+                <li id="ref2"><a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=0&art.codiceRedazionale=008G0104&art.idArticolo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2008-04-30&art.progressivo=0">Gazzetta Ufficiale, Art.2</a></li>
+
+                <li id="ref3"><a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&art.idArticolo=17&art.versione=1&art.codiceRedazionale=008G0104&art.dataPubblicazioneGazzetta=2008-04-30&art.idGruppo=3&art.idSottoArticolo1=10&art.idSottoArticolo=1&art.flagTipoArticolo=0">Gazzetta Ufficiale, Art.17</a></li>
+
+                <li id="ref4"><a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&art.idArticolo=18&art.versione=1&art.codiceRedazionale=008G0104&art.dataPubblicazioneGazzetta=2008-04-30&art.idGruppo=3&art.idSottoArticolo1=10&art.idSottoArticolo=1&art.flagTipoArticolo=0">Gazzetta Ufficiale, Art.18</a></li>
+    
+                <li id="ref5"><a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.progressivo=0&art.idArticolo=41&art.versione=1&art.codiceRedazionale=008G0104&art.dataPubblicazioneGazzetta=2008-04-30&art.idGruppo=7&art.idSottoArticolo1=10&art.idSottoArticolo=1&art.flagTipoArticolo=0">Gazzetta Ufficiale, Art.41</a></li>
+            </ol>
+        </section>
+
+
+        <!--DOWNLOAD: risorse complete-->
+        <section id="download">
+            <div class="sezione_download">
+                <h2>📚 Approfondisci con la Guida Completa</h2>
+                <p>Questa pagina web fornisce una panoramica essenziale dei concetti fondamentali dettagliati nel PDF scaricabile:</p>
+                
+                <a href="📋Guida alla valutazione dei rischi aziendali.pdf" class="pulsante_download">📥 Scarica PDF Guida Completa</a>
+                
+                <a href="https://github.com/Emm4L/Project-Safety-as-a-Service" class="pulsante_download">🔗 Visualizza su Github</a>
+                <p><small>Il progetto sarà open-source e visibile per il tempo necessario alla valutazione dello stesso ed include Codici HTML/CSS e documento PDF.</small></p>
+            </div>
+        </section>
+    </main>
+
+    <!--Parte inferiore della pagina-->
+    <footer>
+        <p><strong>© 2025 | Autore: Emm4l</strong></p>
+        <p><small>Documento per finalità didattiche. Le informazioni riportate sono estratte dalla manualistica di riferimento citata in bibliografia.</small></p>
+    </footer>
+  </body>
+</html>
